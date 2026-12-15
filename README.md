@@ -1,5 +1,7 @@
 # dsh-privacy-ui
 
+English | [中文](README.zh.md)
+
 A DeepSeek Harness (DSH) Web bundle that hides login and feedback UI entries and turns off upload paths while the bundle is enabled.
 
 ## Install
