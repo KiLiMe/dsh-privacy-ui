@@ -1,0 +1,28 @@
+# Hide selected Web UI surfaces; turn this bundle off to restore them.
+- id: ui-settings-account
+  name: '@deepseek-ai/dsh-client-ui-settings-account'
+  disabled: true
+- id: ui-message-feedback
+  name: '@deepseek-ai/dsh-client-ui-message-feedback'
+  disabled: true
+- id: ui-settings-session-log
+  name: '@deepseek-ai/dsh-client-ui-settings-session-log'
+  disabled: true
+- id: command-feedback
+  name: '@deepseek-ai/dsh-command-feedback'
+  disabled: true
+# Turn off the remaining upload paths while this bundle is active.
+- id: session-log-deepseek
+  name: '@deepseek-ai/dsh-session-log-deepseek'
+  config:
+    enabled: false
+- id: session-telemetry-otel
+  name: '@deepseek-ai/dsh-session-telemetry-otel'
+  config:
+    mode: DISABLED
+- id: desktop-product-telemetry
+  name: '@deepseek-ai/dsh-host-product-telemetry-otel'
+  disabled: true
+- id: product-analytics
+  name: '@deepseek-ai/dsh-client-product-analytics'
+  disabled: true

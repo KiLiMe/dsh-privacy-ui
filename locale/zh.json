@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "隐藏界面入口并关闭上传",
+    "description": "隐藏 DeepSeek 账号入口（含“登录”“意见反馈”、账号与余额设置、登录提示）、回答下的好/坏评价按钮与反馈弹窗、/feedback 命令及其 sessionFeedback 服务，以及“设置 → 通用设置 → 数据管理”里的“在使用官方模型 API 时上传 Session Log”开关。同时关闭 Session Log 上传、把 OpenTelemetry 会话遥测模式设为 DISABLED，并禁用产品分析与桌面端产品遥测。设置入口仍可通过回退的“设置”按钮打开；DeepSeek 聊天导入只保留文件导入。关闭本 bundle 会恢复这些界面和 profile 的上传设置。"
+  }
+}

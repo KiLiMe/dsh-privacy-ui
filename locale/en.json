@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hide UI entries and turn off uploads",
+    "description": "Hides the DeepSeek account launcher (Sign in, Feedback, account and balance settings, and sign-in prompts), the good/bad reply rating buttons and feedback dialog, the /feedback command and its sessionFeedback service, and the \"Upload session log when using the official model API\" switch under Settings → General → Data management. It also turns off Session Log upload, sets the OpenTelemetry session telemetry mode to DISABLED, and disables product analytics and desktop product telemetry. Settings stays reachable through the fallback Settings button; DeepSeek chat import keeps only file import. Turning the bundle off restores the UI and the profile's upload settings."
+  }
+}

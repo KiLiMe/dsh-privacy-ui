@@ -1,0 +1,42 @@
+{
+  "name": "dsh-privacy-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hide login, feedback, reply ratings, and upload switches, and turn off Session Log and telemetry uploads in DeepSeek Harness.",
+  "license": "MIT",
+  "author": "KiLiMe",
+  "homepage": "https://github.com/KiLiMe/dsh-privacy-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KiLiMe/dsh-privacy-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KiLiMe/dsh-privacy-ui/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "privacy",
+    "telemetry",
+    "ui"
+  ],
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
